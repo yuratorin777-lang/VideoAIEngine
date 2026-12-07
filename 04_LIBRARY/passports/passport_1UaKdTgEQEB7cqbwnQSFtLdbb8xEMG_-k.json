@@ -1,0 +1,274 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T11:23:50.996831+00:00",
+  "updated_at": "2026-12-07T11:23:50.996844+00:00",
+  "video": {
+    "file_id": "1UaKdTgEQEB7cqbwnQSFtLdbb8xEMG_-k",
+    "filename": "VID_20261013_180236.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "dance",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "educational",
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "social_media",
+      "b_roll_source",
+      "educational"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "Раз, два, три, четыре, пять, шесть, семь, восемь.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.0,
+        "speaker": "Speaker 1",
+        "text": "Раз, два, три, четыре, пять, шесть, семь, восемь."
+      }
+    ],
+    "segment_count": 1
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "music",
+        "ambient"
+      ],
+      "confidence_notes": "Слышен голос тренера или счет, фоновая ритмичная музыка и звуки помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": false,
+    "audio_description": "Ритмичный счет под фоновую танцевальную музыку в помещении.",
+    "music_description": "Простая фоновая ритмичная музыка для занятий",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 24.0,
+      "duration": 24.0,
+      "description": "Трое детей выполняют разминку под счет в светлом зале.",
+      "subjects": [
+        "девочка",
+        "мальчик",
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "ритмичные движения корпусом",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "повороты головы",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "удержание рук на поясе",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "ритмичные движения корпусом",
+        "повороты головы",
+        "удержание рук на поясе"
+      ],
+      "dance_elements": [],
+      "camera": "статичная камера, общий план",
+      "composition": "дети выстроены полукругом или в ряд на переднем плане помещения",
+      "emotion": [
+        "сконцентрированные",
+        "спокойные"
+      ],
+      "location": [],
+      "interaction": "синхронное повторение движений под счет",
+      "visual_tags": [
+        "дети",
+        "танцы",
+        "разминка",
+        "зал"
+      ],
+      "search_phrases": [
+        "дети занимаются танцами в зале",
+        "детская разминка под счет",
+        "дети повторяют движения за тренером"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": true,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "b_roll_source"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 24.0,
+      "duration": 24.0,
+      "semantic_description": "Трое детей выполняют разминку под счет в светлом зале.",
+      "subjects": [
+        "девочка",
+        "мальчик",
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "ритмичные движения корпусом",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "повороты головы",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "удержание рук на поясе",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "сконцентрированные",
+        "спокойные"
+      ],
+      "camera": "статичная камера, общий план",
+      "visual_tags": [
+        "дети",
+        "танцы",
+        "разминка",
+        "зал"
+      ],
+      "search_tags": [
+        "дети",
+        "танцы",
+        "разминка",
+        "зал",
+        "ритмичные движения корпусом",
+        "повороты головы",
+        "удержание рук на поясе",
+        "девочка",
+        "мальчик",
+        "сконцентрированные",
+        "спокойные"
+      ],
+      "search_phrases": [
+        "дети занимаются танцами в зале",
+        "детская разминка под счет",
+        "дети повторяют движения за тренером"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "speaker": "Speaker 1",
+          "text": "Раз, два, три, четыре, пять, шесть, семь, восемь."
+        }
+      ],
+      "spoken_text": "Раз, два, три, четыре, пять, шесть, семь, восемь.",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": true,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": false,
+        "can_use_original_speech": false,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261013_180236.mp4",
+    "keywords": [
+      "дети",
+      "танцы",
+      "разминка",
+      "зал",
+      "девочка",
+      "мальчик",
+      "ритмичные движения корпусом",
+      "повороты головы",
+      "удержание рук на поясе",
+      "сконцентрированные",
+      "спокойные"
+    ],
+    "actions": [
+      "ритмичные движения корпусом",
+      "повороты головы",
+      "удержание рук на поясе"
+    ],
+    "spoken_text": "Раз, два, три, четыре, пять, шесть, семь, восемь.",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": false,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "сконцентрированные",
+      "спокойные"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "дети занимаются танцами в зале",
+      "детская разминка под счет",
+      "дети повторяют движения за тренером"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": false,
+    "can_use_music": false,
+    "can_use_ambient_sound": false,
+    "preserve_original_audio": false
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}

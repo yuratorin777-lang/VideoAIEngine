@@ -1,0 +1,261 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T11:24:06.887323+00:00",
+  "updated_at": "2026-12-07T11:24:06.887336+00:00",
+  "video": {
+    "file_id": "1k9T20qWVTW8jIPuk-76M_4zJ8FBG8Wdc",
+    "filename": "VID_20261013_180255.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "educational",
+    "confidence": 0.9,
+    "categories": [],
+    "secondary_categories": [
+      "lifestyle",
+      "sports_action"
+    ],
+    "possible_use_cases": [
+      "educational",
+      "b_roll_source"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "Четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 12.0,
+        "speaker": "Speaker 1",
+        "text": "Четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь."
+      }
+    ],
+    "segment_count": 1
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "ambient"
+      ],
+      "confidence_notes": "Записан голос человека, считающего упражнения, и фоновый шум помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Слышен счет вслух и окружающая звуковая атмосфера комнаты.",
+    "music_description": "",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 12.0,
+      "duration": 12.0,
+      "description": "Мальчик стоит в центре кадра с расставленными в стороны руками и выполняет упражнение под счет.",
+      "subjects": [
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "разведение рук в стороны",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "вращательные движения кистями",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "вытягивание рук вперед",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "разведение рук в стороны",
+        "вращательные движения кистями",
+        "вытягивание рук вперед"
+      ],
+      "dance_elements": [],
+      "camera": "статичный общий план",
+      "composition": "фигура мальчика расположена по центру кадра",
+      "emotion": [
+        "сосредоточенность"
+      ],
+      "location": [],
+      "interaction": "нет",
+      "visual_tags": [
+        "ребенок",
+        "разминка",
+        "тренировка",
+        "в помещении"
+      ],
+      "search_phrases": [
+        "ребенок делает зарядку",
+        "мальчик выполняет упражнения",
+        "детская разминка в зале"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": false,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 12.0,
+      "duration": 12.0,
+      "semantic_description": "Мальчик стоит в центре кадра с расставленными в стороны руками и выполняет упражнение под счет.",
+      "subjects": [
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "разведение рук в стороны",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "вращательные движения кистями",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "вытягивание рук вперед",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "сосредоточенность"
+      ],
+      "camera": "статичный общий план",
+      "visual_tags": [
+        "ребенок",
+        "разминка",
+        "тренировка",
+        "в помещении"
+      ],
+      "search_tags": [
+        "ребенок",
+        "разминка",
+        "тренировка",
+        "в помещении",
+        "разведение рук в стороны",
+        "вращательные движения кистями",
+        "вытягивание рук вперед",
+        "мальчик",
+        "сосредоточенность"
+      ],
+      "search_phrases": [
+        "ребенок делает зарядку",
+        "мальчик выполняет упражнения",
+        "детская разминка в зале"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 12.0,
+          "speaker": "Speaker 1",
+          "text": "Четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь."
+        }
+      ],
+      "spoken_text": "Четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь.",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": false,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261013_180255.mp4",
+    "keywords": [
+      "ребенок",
+      "разминка",
+      "тренировка",
+      "в помещении",
+      "мальчик",
+      "разведение рук в стороны",
+      "вращательные движения кистями",
+      "вытягивание рук вперед",
+      "сосредоточенность"
+    ],
+    "actions": [
+      "разведение рук в стороны",
+      "вращательные движения кистями",
+      "вытягивание рук вперед"
+    ],
+    "spoken_text": "Четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь. Раз, два, три, четыре, пять, шесть, семь, восемь.",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "сосредоточенность"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "ребенок делает зарядку",
+      "мальчик выполняет упражнения",
+      "детская разминка в зале"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": false,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}

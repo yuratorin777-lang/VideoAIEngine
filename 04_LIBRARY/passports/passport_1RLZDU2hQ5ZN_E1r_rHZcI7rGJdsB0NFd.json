@@ -1,0 +1,250 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T11:23:31.236777+00:00",
+  "updated_at": "2026-12-07T11:23:31.236789+00:00",
+  "video": {
+    "file_id": "1RLZDU2hQ5ZN_E1r_rHZcI7rGJdsB0NFd",
+    "filename": "VID_20261013_180146.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "dance",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "educational",
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "b_roll_source",
+      "social_media",
+      "educational"
+    ]
+  },
+  "transcription": {
+    "has_speech": false,
+    "language": "ru",
+    "full_text": "",
+    "segments": [],
+    "segment_count": 0
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": false,
+    "has_voice_over": false,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "music",
+      "detected_categories": [
+        "music",
+        "ambient"
+      ],
+      "confidence_notes": "Слышна фоновая ритмичная музыка и звуки помещения"
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": false,
+    "audio_description": "Фоновая ритмичная музыка и звуки студии",
+    "music_description": "Ритмичная фоновая музыка",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 18.0,
+      "duration": 18.0,
+      "description": "Трое детей стоят в танцевальной студии с руками на поясе и слушают музыку",
+      "subjects": [
+        "девочка",
+        "мальчик",
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "руки на поясе",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "стоять в стойке",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "покачивание под ритм",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "руки на поясе",
+        "стоять в стойке",
+        "покачивание под ритм"
+      ],
+      "dance_elements": [],
+      "camera": "Статичная камера среднего плана",
+      "composition": "Групповой портрет в полный рост",
+      "emotion": [
+        "сосредоточенность"
+      ],
+      "location": [],
+      "interaction": "дети занимаются синхронно под руководством",
+      "visual_tags": [
+        "дети",
+        "танцевальная студия",
+        "тренировка"
+      ],
+      "search_phrases": [
+        "дети занимаются в танцевальной студии",
+        "дети стоят с руками на поясе",
+        "ребенок на танцах"
+      ],
+      "audio_in_scene": {
+        "speech": false,
+        "voice_over": false,
+        "music": true,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "b_roll_source"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 18.0,
+      "duration": 18.0,
+      "semantic_description": "Трое детей стоят в танцевальной студии с руками на поясе и слушают музыку",
+      "subjects": [
+        "девочка",
+        "мальчик",
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "руки на поясе",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "стоять в стойке",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "покачивание под ритм",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "сосредоточенность"
+      ],
+      "camera": "Статичная камера среднего плана",
+      "visual_tags": [
+        "дети",
+        "танцевальная студия",
+        "тренировка"
+      ],
+      "search_tags": [
+        "дети",
+        "танцевальная студия",
+        "тренировка",
+        "руки на поясе",
+        "стоять в стойке",
+        "покачивание под ритм",
+        "девочка",
+        "мальчик",
+        "сосредоточенность"
+      ],
+      "search_phrases": [
+        "дети занимаются в танцевальной студии",
+        "дети стоят с руками на поясе",
+        "ребенок на танцах"
+      ],
+      "speech": [],
+      "spoken_text": "",
+      "has_speech": false,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": false,
+        "has_music": true,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": false,
+        "can_use_original_speech": false,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261013_180146.mp4",
+    "keywords": [
+      "дети",
+      "танцевальная студия",
+      "тренировка",
+      "девочка",
+      "мальчик",
+      "руки на поясе",
+      "стоять в стойке",
+      "покачивание под ритм",
+      "сосредоточенность"
+    ],
+    "actions": [
+      "руки на поясе",
+      "стоять в стойке",
+      "покачивание под ритм"
+    ],
+    "spoken_text": "",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": false,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": false,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "сосредоточенность"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "дети занимаются в танцевальной студии",
+      "дети стоят с руками на поясе",
+      "ребенок на танцах"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": false,
+    "can_use_music": false,
+    "can_use_ambient_sound": false,
+    "preserve_original_audio": false
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "no_speech_detected"
+  }
+}

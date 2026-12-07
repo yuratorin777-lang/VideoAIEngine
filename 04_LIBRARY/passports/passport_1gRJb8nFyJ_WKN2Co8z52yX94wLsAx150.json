@@ -1,0 +1,251 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T11:22:59.078535+00:00",
+  "updated_at": "2026-12-07T11:22:59.078547+00:00",
+  "video": {
+    "file_id": "1gRJb8nFyJ_WKN2Co8z52yX94wLsAx150",
+    "filename": "VID_20261012_170628.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "sports_action",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "educational",
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "b_roll_source",
+      "educational",
+      "social_media"
+    ]
+  },
+  "transcription": {
+    "has_speech": false,
+    "language": "ru",
+    "full_text": "",
+    "segments": [],
+    "segment_count": 0
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": false,
+    "has_voice_over": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "ambient",
+      "detected_categories": [
+        "ambient"
+      ],
+      "confidence_notes": "Слышен фоновый шум помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": false,
+    "audio_description": "Фоновый звук помещения без речи и музыки.",
+    "music_description": "",
+    "voice_over_description": "",
+    "notes": "Оригинальный звук служебный, содержит фоновый шум."
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 9.3,
+      "duration": 9.3,
+      "description": "Дети стоят в ряд в зале, мальчик на переднем плане выполняет упражнение на носках, рядом появляются девочки.",
+      "subjects": [
+        "мальчик",
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "руки на поясе",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "стойка на носках",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "ожидание упражнения",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "руки на поясе",
+        "стойка на носках",
+        "ожидание упражнения"
+      ],
+      "dance_elements": [],
+      "camera": "статичный средний план",
+      "composition": "три четверти, дети расположены по диагонали",
+      "emotion": [
+        "сосредоточенность"
+      ],
+      "location": [],
+      "interaction": "дети занимаются в группе",
+      "visual_tags": [
+        "дети",
+        "спорт",
+        "зал",
+        "упражнение"
+      ],
+      "search_phrases": [
+        "дети делают зарядку в зале",
+        "мальчик стоит на носках",
+        "занятие физкультурой для детей"
+      ],
+      "audio_in_scene": {
+        "speech": false,
+        "voice_over": false,
+        "music": false,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "b_roll_source"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 9.3,
+      "duration": 9.3,
+      "semantic_description": "Дети стоят в ряд в зале, мальчик на переднем плане выполняет упражнение на носках, рядом появляются девочки.",
+      "subjects": [
+        "мальчик",
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "руки на поясе",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "стойка на носках",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "ожидание упражнения",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "сосредоточенность"
+      ],
+      "camera": "статичный средний план",
+      "visual_tags": [
+        "дети",
+        "спорт",
+        "зал",
+        "упражнение"
+      ],
+      "search_tags": [
+        "дети",
+        "спорт",
+        "зал",
+        "упражнение",
+        "руки на поясе",
+        "стойка на носках",
+        "ожидание упражнения",
+        "мальчик",
+        "девочка",
+        "сосредоточенность"
+      ],
+      "search_phrases": [
+        "дети делают зарядку в зале",
+        "мальчик стоит на носках",
+        "занятие физкультурой для детей"
+      ],
+      "speech": [],
+      "spoken_text": "",
+      "has_speech": false,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": false,
+        "has_music": false,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": false,
+        "can_use_original_speech": false,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261012_170628.mp4",
+    "keywords": [
+      "дети",
+      "спорт",
+      "зал",
+      "упражнение",
+      "мальчик",
+      "девочка",
+      "руки на поясе",
+      "стойка на носках",
+      "ожидание упражнения",
+      "сосредоточенность"
+    ],
+    "actions": [
+      "руки на поясе",
+      "стойка на носках",
+      "ожидание упражнения"
+    ],
+    "spoken_text": "",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": false,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "сосредоточенность"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "дети делают зарядку в зале",
+      "мальчик стоит на носках",
+      "занятие физкультурой для детей"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": false,
+    "can_use_music": false,
+    "can_use_ambient_sound": false,
+    "preserve_original_audio": false
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "no_speech_detected"
+  }
+}

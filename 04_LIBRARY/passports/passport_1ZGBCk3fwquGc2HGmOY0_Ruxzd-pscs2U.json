@@ -1,0 +1,246 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T11:24:39.198020+00:00",
+  "updated_at": "2026-12-07T11:24:39.198033+00:00",
+  "video": {
+    "file_id": "1ZGBCk3fwquGc2HGmOY0_Ruxzd-pscs2U",
+    "filename": "VID_20261013_180325.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "dance",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "social_media",
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "social_media",
+      "b_roll_source",
+      "dance"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "раз и два и три и четыре",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.8,
+        "speaker": "Speaker 1",
+        "text": "раз и два и три и четыре"
+      }
+    ],
+    "segment_count": 1
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": true,
+    "has_ambient_sound": false,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "music"
+      ],
+      "confidence_notes": "Слышен голос девочки, считающей под ритмичную музыку."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Голос ребенка, считающего в такт, на фоне играет ритмичная музыка.",
+    "music_description": "Ритмичная фоновая музыка",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 6.8,
+      "duration": 6.8,
+      "description": "Девочка в комнате ритмично двигает руками под счет и музыку.",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "жестикуляция руками",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "активный взгляд в камеру",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "жестикуляция руками",
+        "активный взгляд в камеру"
+      ],
+      "dance_elements": [],
+      "camera": "статичная камера, общий план",
+      "composition": "центральная композиция",
+      "emotion": [
+        "увлеченность",
+        "концентрация"
+      ],
+      "location": [],
+      "interaction": "нет",
+      "visual_tags": [
+        "ребёнок",
+        "танец",
+        "движения"
+      ],
+      "search_phrases": [
+        "девочка двигает руками под музыку",
+        "ребенок делает упражнения под счет"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": true,
+        "ambient_sound": false,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 6.8,
+      "duration": 6.8,
+      "semantic_description": "Девочка в комнате ритмично двигает руками под счет и музыку.",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "жестикуляция руками",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "активный взгляд в камеру",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "увлеченность",
+        "концентрация"
+      ],
+      "camera": "статичная камера, общий план",
+      "visual_tags": [
+        "ребёнок",
+        "танец",
+        "движения"
+      ],
+      "search_tags": [
+        "ребёнок",
+        "танец",
+        "движения",
+        "жестикуляция руками",
+        "активный взгляд в камеру",
+        "девочка",
+        "увлеченность",
+        "концентрация"
+      ],
+      "search_phrases": [
+        "девочка двигает руками под музыку",
+        "ребенок делает упражнения под счет"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 6.8,
+          "speaker": "Speaker 1",
+          "text": "раз и два и три и четыре"
+        }
+      ],
+      "spoken_text": "раз и два и три и четыре",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": true,
+        "has_ambient_sound": false,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": true
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261013_180325.mp4",
+    "keywords": [
+      "ребёнок",
+      "танец",
+      "движения",
+      "девочка",
+      "жестикуляция руками",
+      "активный взгляд в камеру",
+      "увлеченность",
+      "концентрация"
+    ],
+    "actions": [
+      "жестикуляция руками",
+      "активный взгляд в камеру"
+    ],
+    "spoken_text": "раз и два и три и четыре",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": true,
+    "has_ambient_sound": false,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "увлеченность",
+      "концентрация"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "девочка двигает руками под музыку",
+      "ребенок делает упражнения под счет"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": true,
+    "can_use_ambient_sound": false,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}
