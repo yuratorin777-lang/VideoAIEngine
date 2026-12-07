@@ -1,0 +1,274 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T12:50:59.382378+00:00",
+  "updated_at": "2026-12-07T12:50:59.382388+00:00",
+  "video": {
+    "file_id": "1mweQBd6qlDDpr8Bn-LZkJGIWPaPTczX6",
+    "filename": "VID_20261103_180406.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "dance",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "educational",
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "social_media",
+      "b_roll_source",
+      "educational"
+    ]
+  },
+  "transcription": {
+    "has_speech": false,
+    "language": "ru",
+    "full_text": "",
+    "segments": [],
+    "segment_count": 0
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": false,
+    "has_voice_over": false,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "music",
+      "detected_categories": [
+        "music",
+        "ambient"
+      ],
+      "confidence_notes": "Слышна фоновая музыка ичеткий счет в ритм"
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Фоновая музыка с голосовым счетом в такт движениям",
+    "music_description": "Ритмичный музыкальный фон для занятий",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 8.0,
+      "duration": 8.0,
+      "description": "Дети под руководством наставника выполняют ритмичные движения рук и ног под счет в зале.",
+      "subjects": [
+        "дети",
+        "наставник"
+      ],
+      "actions": [
+        {
+          "action": "ритмичные шаги в сторону",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "поднимание рук",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "синхронное движение ног",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "жестикуляция",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "ритмичные шаги в сторону",
+        "поднимание рук",
+        "синхронное движение ног",
+        "жестикуляция"
+      ],
+      "dance_elements": [],
+      "camera": "статичный общий план",
+      "composition": "дети выстроены полукругом в просторном светлом зале",
+      "emotion": [
+        "радость",
+        "увлеченность",
+        "старание"
+      ],
+      "location": [],
+      "interaction": "дети повторяют движения за наставником",
+      "visual_tags": [
+        "дети",
+        "танец",
+        "занятие",
+        "хореография"
+      ],
+      "search_phrases": [
+        "дети занимаются танцами в зале",
+        "детская хореография занятие",
+        "дети выполняют упражнения под музыку"
+      ],
+      "audio_in_scene": {
+        "speech": false,
+        "voice_over": false,
+        "music": true,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "b_roll_source"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 8.0,
+      "duration": 8.0,
+      "semantic_description": "Дети под руководством наставника выполняют ритмичные движения рук и ног под счет в зале.",
+      "subjects": [
+        "дети",
+        "наставник"
+      ],
+      "actions": [
+        {
+          "action": "ритмичные шаги в сторону",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "поднимание рук",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "синхронное движение ног",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "жестикуляция",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "радость",
+        "увлеченность",
+        "старание"
+      ],
+      "camera": "статичный общий план",
+      "visual_tags": [
+        "дети",
+        "танец",
+        "занятие",
+        "хореография"
+      ],
+      "search_tags": [
+        "дети",
+        "танец",
+        "занятие",
+        "хореография",
+        "ритмичные шаги в сторону",
+        "поднимание рук",
+        "синхронное движение ног",
+        "жестикуляция",
+        "наставник",
+        "радость",
+        "увлеченность",
+        "старание"
+      ],
+      "search_phrases": [
+        "дети занимаются танцами в зале",
+        "детская хореография занятие",
+        "дети выполняют упражнения под музыку"
+      ],
+      "speech": [],
+      "spoken_text": "",
+      "has_speech": false,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": false,
+        "has_music": true,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": false,
+        "can_use_original_music": true
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261103_180406.mp4",
+    "keywords": [
+      "дети",
+      "танец",
+      "занятие",
+      "хореография",
+      "наставник",
+      "ритмичные шаги в сторону",
+      "поднимание рук",
+      "синхронное движение ног",
+      "жестикуляция",
+      "радость",
+      "увлеченность",
+      "старание"
+    ],
+    "actions": [
+      "ритмичные шаги в сторону",
+      "поднимание рук",
+      "синхронное движение ног",
+      "жестикуляция"
+    ],
+    "spoken_text": "",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": false,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "радость",
+      "увлеченность",
+      "старание"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "дети занимаются танцами в зале",
+      "детская хореография занятие",
+      "дети выполняют упражнения под музыку"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": false,
+    "can_use_music": true,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "no_speech_detected"
+  }
+}

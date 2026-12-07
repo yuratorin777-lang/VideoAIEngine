@@ -1,0 +1,245 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T12:52:23.540513+00:00",
+  "updated_at": "2026-12-07T12:52:23.540524+00:00",
+  "video": {
+    "file_id": "1Fn5YsxaWebqbQ1j110zlcux87ZbaFmsv",
+    "filename": "VID_20261120_180409.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "lifestyle",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "educational"
+    ],
+    "possible_use_cases": [
+      "b_roll_source",
+      "social_media"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "Один, два, три, четыре, пять, шесть, семь, восемь",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 10.0,
+        "speaker": "Девочка",
+        "text": "Один, два, три, четыре, пять, шесть, семь, восемь"
+      }
+    ],
+    "segment_count": 1
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "music",
+        "ambient"
+      ],
+      "confidence_notes": "Слышна речь ребенка в кадре на фоне ритмичной музыки и звуков помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Речь ребенка, считающего вслух, наложена на фоне ритмичной фоновой музыки.",
+    "music_description": "Ритмичная фоновая музыка",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 10.0,
+      "duration": 10.0,
+      "description": "Маленькая девочка стоит в комнате и считает вслух под музыку",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "речь в кадре",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "детский счет",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "речь в кадре",
+        "детский счет"
+      ],
+      "dance_elements": [],
+      "camera": "статичный средний план",
+      "composition": "девочка находится в центре кадра на фоне светлой стены",
+      "emotion": [
+        "спокойная",
+        "сосредоточенная"
+      ],
+      "location": [],
+      "interaction": "нет",
+      "visual_tags": [
+        "ребенок",
+        "комната",
+        "счет"
+      ],
+      "search_phrases": [
+        "маленькая девочка считает вслух",
+        "ребенок в комнате"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": true,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 10.0,
+      "duration": 10.0,
+      "semantic_description": "Маленькая девочка стоит в комнате и считает вслух под музыку",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "речь в кадре",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "детский счет",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "спокойная",
+        "сосредоточенная"
+      ],
+      "camera": "статичный средний план",
+      "visual_tags": [
+        "ребенок",
+        "комната",
+        "счет"
+      ],
+      "search_tags": [
+        "ребенок",
+        "комната",
+        "счет",
+        "речь в кадре",
+        "детский счет",
+        "девочка",
+        "спокойная",
+        "сосредоточенная"
+      ],
+      "search_phrases": [
+        "маленькая девочка считает вслух",
+        "ребенок в комнате"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "speaker": "Девочка",
+          "text": "Один, два, три, четыре, пять, шесть, семь, восемь"
+        }
+      ],
+      "spoken_text": "Один, два, три, четыре, пять, шесть, семь, восемь",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": true,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": true
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261120_180409.mp4",
+    "keywords": [
+      "ребенок",
+      "комната",
+      "счет",
+      "девочка",
+      "речь в кадре",
+      "детский счет",
+      "спокойная",
+      "сосредоточенная"
+    ],
+    "actions": [
+      "речь в кадре",
+      "детский счет"
+    ],
+    "spoken_text": "Один, два, три, четыре, пять, шесть, семь, восемь",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": true,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "спокойная",
+      "сосредоточенная"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "маленькая девочка считает вслух",
+      "ребенок в комнате"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": true,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}

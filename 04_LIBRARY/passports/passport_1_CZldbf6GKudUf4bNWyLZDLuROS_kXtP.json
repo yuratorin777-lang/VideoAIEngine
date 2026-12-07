@@ -1,0 +1,241 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T12:51:44.652737+00:00",
+  "updated_at": "2026-12-07T12:51:44.652770+00:00",
+  "video": {
+    "file_id": "1_CZldbf6GKudUf4bNWyLZDLuROS_kXtP",
+    "filename": "VID_20261120_180334.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "dance",
+    "confidence": 0.9,
+    "categories": [],
+    "secondary_categories": [
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "b_roll_source",
+      "behind_the_scenes"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "раз, два, три, четыре, пять, шесть, семь, восемь",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 14.1,
+        "speaker": "Instructor",
+        "text": "раз, два, три, четыре, пять, шесть, семь, восемь"
+      }
+    ],
+    "segment_count": 1
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": true,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "ambient",
+        "noise"
+      ],
+      "confidence_notes": "Закадровый счет инструктора и акустика помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Закадровый счет инструктора, фоновый шум помещения",
+    "music_description": "",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 14.1,
+      "duration": 14.1,
+      "description": "Маленькая девочка стоит в танцевальном зале руки в боки, слушая счет и оглядываясь по сторонам.",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "руки в боки",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "поворот головы",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "руки в боки",
+        "поворот головы"
+      ],
+      "dance_elements": [],
+      "camera": "статичная",
+      "composition": "общий план",
+      "emotion": [
+        "любопытство",
+        "ожидание"
+      ],
+      "location": [],
+      "interaction": "",
+      "visual_tags": [
+        "ребенок",
+        "танцевальный зал"
+      ],
+      "search_phrases": [
+        "маленькая девочка в танцевальном зале",
+        "ребенок слушает инструктора"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": false,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 14.1,
+      "duration": 14.1,
+      "semantic_description": "Маленькая девочка стоит в танцевальном зале руки в боки, слушая счет и оглядываясь по сторонам.",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "руки в боки",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "поворот головы",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "любопытство",
+        "ожидание"
+      ],
+      "camera": "статичная",
+      "visual_tags": [
+        "ребенок",
+        "танцевальный зал"
+      ],
+      "search_tags": [
+        "ребенок",
+        "танцевальный зал",
+        "руки в боки",
+        "поворот головы",
+        "девочка",
+        "любопытство",
+        "ожидание"
+      ],
+      "search_phrases": [
+        "маленькая девочка в танцевальном зале",
+        "ребенок слушает инструктора"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 14.1,
+          "speaker": "Instructor",
+          "text": "раз, два, три, четыре, пять, шесть, семь, восемь"
+        }
+      ],
+      "spoken_text": "раз, два, три, четыре, пять, шесть, семь, восемь",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": false,
+        "has_ambient_sound": true,
+        "has_noise": true,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261120_180334.mp4",
+    "keywords": [
+      "ребенок",
+      "танцевальный зал",
+      "девочка",
+      "руки в боки",
+      "поворот головы",
+      "любопытство",
+      "ожидание"
+    ],
+    "actions": [
+      "руки в боки",
+      "поворот головы"
+    ],
+    "spoken_text": "раз, два, три, четыре, пять, шесть, семь, восемь",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": true,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "любопытство",
+      "ожидание"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "маленькая девочка в танцевальном зале",
+      "ребенок слушает инструктора"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": false,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}

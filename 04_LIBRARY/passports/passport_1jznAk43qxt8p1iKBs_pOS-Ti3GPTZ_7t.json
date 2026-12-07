@@ -1,0 +1,330 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T12:53:36.217109+00:00",
+  "updated_at": "2026-12-07T12:53:36.217120+00:00",
+  "video": {
+    "file_id": "1jznAk43qxt8p1iKBs_pOS-Ti3GPTZ_7t",
+    "filename": "VID_20261120_180553.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "lifestyle",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "educational",
+      "social_media"
+    ],
+    "possible_use_cases": [
+      "social_media",
+      "b_roll_source",
+      "educational"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "speaker": "Speaker 1",
+        "text": "Раз, и, два."
+      },
+      {
+        "start": 2.0,
+        "end": 4.0,
+        "speaker": "Speaker 1",
+        "text": "Раз, и, два."
+      },
+      {
+        "start": 4.0,
+        "end": 6.5,
+        "speaker": "Speaker 1",
+        "text": "Раз, и, два."
+      },
+      {
+        "start": 6.5,
+        "end": 8.5,
+        "speaker": "Speaker 1",
+        "text": "Раз, и, два."
+      },
+      {
+        "start": 8.5,
+        "end": 10.0,
+        "speaker": "Speaker 1",
+        "text": "Раз, и, два."
+      },
+      {
+        "start": 10.0,
+        "end": 11.5,
+        "speaker": "Speaker 1",
+        "text": "Раз, и, два."
+      },
+      {
+        "start": 11.5,
+        "end": 13.0,
+        "speaker": "Speaker 1",
+        "text": "Раз, и, два."
+      }
+    ],
+    "segment_count": 7
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "ambient"
+      ],
+      "confidence_notes": "Слышен голос, считающий вслух, и акустика помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Запись детского счета с голосом из комнаты.",
+    "music_description": "",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 13.0,
+      "duration": 13.0,
+      "description": "Девочка стоит в комнате и ритмично поднимает руку в сторону под счет.",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "подъем правой руки в сторону",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "опускание руки",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "жестикуляция",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "подъем правой руки в сторону",
+        "опускание руки",
+        "жестикуляция"
+      ],
+      "dance_elements": [],
+      "camera": "статичный общий план",
+      "composition": "по центру кадра",
+      "emotion": [
+        "спокойствие",
+        "концентрация"
+      ],
+      "location": [],
+      "interaction": "нет",
+      "visual_tags": [
+        "девочка",
+        "комната",
+        "упражнение"
+      ],
+      "search_phrases": [
+        "девочка делает упражнение в комнате",
+        "ребенок считает и поднимает руку"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": false,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 13.0,
+      "duration": 13.0,
+      "semantic_description": "Девочка стоит в комнате и ритмично поднимает руку в сторону под счет.",
+      "subjects": [
+        "девочка"
+      ],
+      "actions": [
+        {
+          "action": "подъем правой руки в сторону",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "опускание руки",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "жестикуляция",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "спокойствие",
+        "концентрация"
+      ],
+      "camera": "статичный общий план",
+      "visual_tags": [
+        "девочка",
+        "комната",
+        "упражнение"
+      ],
+      "search_tags": [
+        "девочка",
+        "комната",
+        "упражнение",
+        "подъем правой руки в сторону",
+        "опускание руки",
+        "жестикуляция",
+        "спокойствие",
+        "концентрация"
+      ],
+      "search_phrases": [
+        "девочка делает упражнение в комнате",
+        "ребенок считает и поднимает руку"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "speaker": "Speaker 1",
+          "text": "Раз, и, два."
+        },
+        {
+          "start": 2.0,
+          "end": 4.0,
+          "speaker": "Speaker 1",
+          "text": "Раз, и, два."
+        },
+        {
+          "start": 4.0,
+          "end": 6.5,
+          "speaker": "Speaker 1",
+          "text": "Раз, и, два."
+        },
+        {
+          "start": 6.5,
+          "end": 8.5,
+          "speaker": "Speaker 1",
+          "text": "Раз, и, два."
+        },
+        {
+          "start": 8.5,
+          "end": 10.0,
+          "speaker": "Speaker 1",
+          "text": "Раз, и, два."
+        },
+        {
+          "start": 10.0,
+          "end": 11.5,
+          "speaker": "Speaker 1",
+          "text": "Раз, и, два."
+        },
+        {
+          "start": 11.5,
+          "end": 13.0,
+          "speaker": "Speaker 1",
+          "text": "Раз, и, два."
+        }
+      ],
+      "spoken_text": "Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два.",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": false,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261120_180553.mp4",
+    "keywords": [
+      "девочка",
+      "комната",
+      "упражнение",
+      "подъем правой руки в сторону",
+      "опускание руки",
+      "жестикуляция",
+      "спокойствие",
+      "концентрация"
+    ],
+    "actions": [
+      "подъем правой руки в сторону",
+      "опускание руки",
+      "жестикуляция"
+    ],
+    "spoken_text": "Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два. Раз, и, два.",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "спокойствие",
+      "концентрация"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "девочка делает упражнение в комнате",
+      "ребенок считает и поднимает руку"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": false,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}
