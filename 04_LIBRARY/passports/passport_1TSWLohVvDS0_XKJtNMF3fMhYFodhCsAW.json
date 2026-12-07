@@ -1,0 +1,331 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T12:39:44.206424+00:00",
+  "updated_at": "2026-12-07T12:39:44.206435+00:00",
+  "video": {
+    "file_id": "1TSWLohVvDS0_XKJtNMF3fMhYFodhCsAW",
+    "filename": "VID_20261030_181652.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "educational",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "dance",
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "educational",
+      "b_roll_source",
+      "behind_the_scenes"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "Вот эти молодцы. Три, четыре, раз, два, три, четыре. Раз, два, три, четыре. Раз, два, три, четыре, умнички. Ножки вместе работаем. Раз, два, три, четыре, раз, два, три, четыре. Покажи пальчики на ножках. Раз, два, три, четыре.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.0,
+        "speaker": "Instructor",
+        "text": "Вот эти молодцы."
+      },
+      {
+        "start": 6.0,
+        "end": 17.0,
+        "speaker": "Instructor",
+        "text": "Три, четыре, раз, два, три, четыре. Раз, два, три, четыре. Раз, два, три, четыре."
+      },
+      {
+        "start": 17.0,
+        "end": 26.0,
+        "speaker": "Instructor",
+        "text": "Раз, два, три, четыре, умнички. Ножки вместе работаем."
+      },
+      {
+        "start": 26.0,
+        "end": 35.0,
+        "speaker": "Instructor",
+        "text": "Раз, два, три, четыре, раз, два, три, четыре."
+      },
+      {
+        "start": 35.0,
+        "end": 47.9,
+        "speaker": "Instructor",
+        "text": "Покажи пальчики на ножках. Раз, два, три, четыре."
+      }
+    ],
+    "segment_count": 5
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "ambient"
+      ],
+      "confidence_notes": "Слышен голос тренера, дающего указания, и легкий звуковой фон помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Голос тренера, считающего ритм и хвалящего детей.",
+    "music_description": "",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 47.9,
+      "duration": 47.9,
+      "description": "Дети сидят на полу в зале, тренер помогает им выполнять упражнения на растяжку ног под счет.",
+      "subjects": [
+        "дети",
+        "тренер"
+      ],
+      "actions": [
+        {
+          "action": "сидение на полу",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "вытягивание ног",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "работа со стопами",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "счет тренера",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "сидение на полу",
+        "вытягивание ног",
+        "работа со стопами",
+        "счет тренера"
+      ],
+      "dance_elements": [],
+      "camera": "Общий план, статичная камера",
+      "composition": "Камера направлена на группу детей сидящих на полу",
+      "emotion": [
+        "спокойствие",
+        "сосредоточенность"
+      ],
+      "location": [],
+      "interaction": "Тренер взаимодействует с детьми, поправляет их положение",
+      "visual_tags": [
+        "дети",
+        "тренировка",
+        "хореография",
+        "зал"
+      ],
+      "search_phrases": [
+        "дети занимаются хореографией в зале",
+        "тренер занимается с детьми на полу",
+        "детская гимнастика занятие"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": false,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 47.9,
+      "duration": 47.9,
+      "semantic_description": "Дети сидят на полу в зале, тренер помогает им выполнять упражнения на растяжку ног под счет.",
+      "subjects": [
+        "дети",
+        "тренер"
+      ],
+      "actions": [
+        {
+          "action": "сидение на полу",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "вытягивание ног",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "работа со стопами",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "счет тренера",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "спокойствие",
+        "сосредоточенность"
+      ],
+      "camera": "Общий план, статичная камера",
+      "visual_tags": [
+        "дети",
+        "тренировка",
+        "хореография",
+        "зал"
+      ],
+      "search_tags": [
+        "дети",
+        "тренировка",
+        "хореография",
+        "зал",
+        "сидение на полу",
+        "вытягивание ног",
+        "работа со стопами",
+        "счет тренера",
+        "тренер",
+        "спокойствие",
+        "сосредоточенность"
+      ],
+      "search_phrases": [
+        "дети занимаются хореографией в зале",
+        "тренер занимается с детьми на полу",
+        "детская гимнастика занятие"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "speaker": "Instructor",
+          "text": "Вот эти молодцы."
+        },
+        {
+          "start": 6.0,
+          "end": 17.0,
+          "speaker": "Instructor",
+          "text": "Три, четыре, раз, два, три, четыре. Раз, два, три, четыре. Раз, два, три, четыре."
+        },
+        {
+          "start": 17.0,
+          "end": 26.0,
+          "speaker": "Instructor",
+          "text": "Раз, два, три, четыре, умнички. Ножки вместе работаем."
+        },
+        {
+          "start": 26.0,
+          "end": 35.0,
+          "speaker": "Instructor",
+          "text": "Раз, два, три, четыре, раз, два, три, четыре."
+        },
+        {
+          "start": 35.0,
+          "end": 47.9,
+          "speaker": "Instructor",
+          "text": "Покажи пальчики на ножках. Раз, два, три, четыре."
+        }
+      ],
+      "spoken_text": "Вот эти молодцы. Три, четыре, раз, два, три, четыре. Раз, два, три, четыре. Раз, два, три, четыре. Раз, два, три, четыре, умнички. Ножки вместе работаем. Раз, два, три, четыре, раз, два, три, четыре. Покажи пальчики на ножках. Раз, два, три, четыре.",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": false,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261030_181652.mp4",
+    "keywords": [
+      "дети",
+      "тренировка",
+      "хореография",
+      "зал",
+      "тренер",
+      "сидение на полу",
+      "вытягивание ног",
+      "работа со стопами",
+      "счет тренера",
+      "спокойствие",
+      "сосредоточенность"
+    ],
+    "actions": [
+      "сидение на полу",
+      "вытягивание ног",
+      "работа со стопами",
+      "счет тренера"
+    ],
+    "spoken_text": "Вот эти молодцы. Три, четыре, раз, два, три, четыре. Раз, два, три, четыре. Раз, два, три, четыре, умнички. Ножки вместе работаем. Раз, два, три, четыре, раз, два, три, четыре. Покажи пальчики на ножках. Раз, два, три, четыре.",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "спокойствие",
+      "сосредоточенность"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "дети занимаются хореографией в зале",
+      "тренер занимается с детьми на полу",
+      "детская гимнастика занятие"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": false,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}

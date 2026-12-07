@@ -1,0 +1,269 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T12:38:54.641857+00:00",
+  "updated_at": "2026-12-07T12:38:54.641868+00:00",
+  "video": {
+    "file_id": "1grt5MwMOvmEdbPzqBwqW4Txyyir8EjO6",
+    "filename": "VID_20261027_180708.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "dance",
+    "confidence": 0.95,
+    "categories": [],
+    "secondary_categories": [
+      "educational",
+      "sports_action"
+    ],
+    "possible_use_cases": [
+      "educational",
+      "b_roll_source",
+      "behind_the_scenes"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 13.0,
+        "speaker": "Тренер",
+        "text": "Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два."
+      }
+    ],
+    "segment_count": 1
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "ambient"
+      ],
+      "confidence_notes": "Слышен голос считающего тренера и акустика помещения."
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Голос тренера, ведущего счет занятию, и естественная звуковая атмосфера зала.",
+    "music_description": "",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 13.0,
+      "duration": 13.0,
+      "description": "Дети повторяют танцевальные движения за кадром под счет тренера в светлой студии.",
+      "subjects": [
+        "дети",
+        "тренер"
+      ],
+      "actions": [
+        {
+          "action": "подъем руки вверх",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "ритмичные движения руками",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "синхронное повторение упражнений",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "подъем руки вверх",
+        "ритмичные движения руками",
+        "синхронное повторение упражнений"
+      ],
+      "dance_elements": [],
+      "camera": "статичный общий план",
+      "composition": "дети выстроены полукругом в помещении студии",
+      "emotion": [
+        "сосредоточенность",
+        "усердие"
+      ],
+      "location": [],
+      "interaction": "дети повторяют движения за инструктором",
+      "visual_tags": [
+        "дети",
+        "танец",
+        "тренировка",
+        "студия"
+      ],
+      "search_phrases": [
+        "дети занимаются танцами в студии",
+        "детская танцевальная тренировка",
+        "тренер ведет счет для детей"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": false,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "b_roll_source"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 13.0,
+      "duration": 13.0,
+      "semantic_description": "Дети повторяют танцевальные движения за кадром под счет тренера в светлой студии.",
+      "subjects": [
+        "дети",
+        "тренер"
+      ],
+      "actions": [
+        {
+          "action": "подъем руки вверх",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "ритмичные движения руками",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "синхронное повторение упражнений",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "сосредоточенность",
+        "усердие"
+      ],
+      "camera": "статичный общий план",
+      "visual_tags": [
+        "дети",
+        "танец",
+        "тренировка",
+        "студия"
+      ],
+      "search_tags": [
+        "дети",
+        "танец",
+        "тренировка",
+        "студия",
+        "подъем руки вверх",
+        "ритмичные движения руками",
+        "синхронное повторение упражнений",
+        "тренер",
+        "сосредоточенность",
+        "усердие"
+      ],
+      "search_phrases": [
+        "дети занимаются танцами в студии",
+        "детская танцевальная тренировка",
+        "тренер ведет счет для детей"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 13.0,
+          "speaker": "Тренер",
+          "text": "Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два."
+        }
+      ],
+      "spoken_text": "Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два.",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": false,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261027_180708.mp4",
+    "keywords": [
+      "дети",
+      "танец",
+      "тренировка",
+      "студия",
+      "тренер",
+      "подъем руки вверх",
+      "ритмичные движения руками",
+      "синхронное повторение упражнений",
+      "сосредоточенность",
+      "усердие"
+    ],
+    "actions": [
+      "подъем руки вверх",
+      "ритмичные движения руками",
+      "синхронное повторение упражнений"
+    ],
+    "spoken_text": "Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два. Раз, два, три, два.",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "сосредоточенность",
+      "усердие"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "дети занимаются танцами в студии",
+      "детская танцевальная тренировка",
+      "тренер ведет счет для детей"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": false,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}

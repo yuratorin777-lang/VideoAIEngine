@@ -1,7 +1,7 @@
 {
   "passport_version": "3.0",
   "created_at": "2026-12-07T11:23:15.020114+00:00",
-  "updated_at": "2026-12-07T11:23:15.020130+00:00",
+  "updated_at": "2026-12-07T12:36:53.699893+00:00",
   "video": {
     "file_id": "1hMpygPbOdZ7CguQAuGy1TVY2cr6xnDM0",
     "filename": "VID_20261013_180122.mp4",
@@ -15,64 +15,225 @@
     "project": "Pending_Classification",
     "content_type": "raw_footage",
     "status": "pending",
-    "primary_category": null,
-    "confidence": null,
+    "primary_category": "dance",
+    "confidence": 0.95,
     "categories": [],
-    "secondary_categories": [],
-    "possible_use_cases": []
+    "secondary_categories": [
+      "educational"
+    ],
+    "possible_use_cases": [
+      "b_roll_source",
+      "dance"
+    ]
   },
   "transcription": {
     "has_speech": false,
-    "language": "",
+    "language": "ru",
     "full_text": "",
     "segments": [],
     "segment_count": 0
   },
   "audio": {
-    "has_audio": false,
+    "has_audio": true,
     "has_speech": false,
     "has_voice_over": false,
-    "has_music": false,
-    "has_ambient_sound": false,
+    "has_music": true,
+    "has_ambient_sound": true,
     "has_noise": false,
     "has_silence": false,
     "audio_type": "unknown",
     "sound_classification": {
-      "primary_category": "speech",
-      "detected_categories": [],
-      "confidence_notes": ""
+      "primary_category": "music",
+      "detected_categories": [
+        "music",
+        "ambient"
+      ],
+      "confidence_notes": "Слышна ритмичная музыка в помещении."
     },
-    "original_audio_present": false,
+    "original_audio_present": true,
     "preserve_original_audio": false,
-    "audio_description": "",
-    "music_description": "",
+    "audio_description": "Ритмичная музыка и фоновый звук в танцевальном зале.",
+    "music_description": "Ритмичная фоновая музыка",
     "voice_over_description": "",
     "notes": ""
   },
-  "scenes": [],
-  "segments": [],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 6.0,
+      "duration": 6.0,
+      "description": "Двое детей стоят в танцевальном зале с руками на поясе, слушая музыку и слегка покачивая головами.",
+      "subjects": [
+        "девочка",
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "руки на поясе",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "покачивание головой в такт музыке",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "ожидание начала движения",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "руки на поясе",
+        "покачивание головой в такт музыке",
+        "ожидание начала движения"
+      ],
+      "dance_elements": [],
+      "camera": "статичный общий план",
+      "composition": "дети стоят в центре кадра на переднем плане",
+      "emotion": [
+        "сосредоточенность",
+        "внимание"
+      ],
+      "location": [],
+      "interaction": "синхронное выполнение позы",
+      "visual_tags": [
+        "дети",
+        "танцевальный зал",
+        "ожидание"
+      ],
+      "search_phrases": [
+        "дети в танцевальном зале стоят с руками на поясе",
+        "девочка и мальчик слушают музыку в студии"
+      ],
+      "audio_in_scene": {
+        "speech": false,
+        "voice_over": false,
+        "music": true,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "b_roll_source"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 6.0,
+      "duration": 6.0,
+      "semantic_description": "Двое детей стоят в танцевальном зале с руками на поясе, слушая музыку и слегка покачивая головами.",
+      "subjects": [
+        "девочка",
+        "мальчик"
+      ],
+      "actions": [
+        {
+          "action": "руки на поясе",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "покачивание головой в такт музыке",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "ожидание начала движения",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "сосредоточенность",
+        "внимание"
+      ],
+      "camera": "статичный общий план",
+      "visual_tags": [
+        "дети",
+        "танцевальный зал",
+        "ожидание"
+      ],
+      "search_tags": [
+        "дети",
+        "танцевальный зал",
+        "ожидание",
+        "руки на поясе",
+        "покачивание головой в такт музыке",
+        "ожидание начала движения",
+        "девочка",
+        "мальчик",
+        "сосредоточенность",
+        "внимание"
+      ],
+      "search_phrases": [
+        "дети в танцевальном зале стоят с руками на поясе",
+        "девочка и мальчик слушают музыку в студии"
+      ],
+      "speech": [],
+      "spoken_text": "",
+      "has_speech": false,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": false,
+        "has_music": true,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": false,
+        "can_use_original_speech": false,
+        "can_use_original_music": false
+      }
+    }
+  ],
   "search_index": {
     "filename": "VID_20261013_180122.mp4",
-    "keywords": [],
-    "actions": [],
+    "keywords": [
+      "дети",
+      "танцевальный зал",
+      "ожидание",
+      "девочка",
+      "мальчик",
+      "руки на поясе",
+      "покачивание головой в такт музыке",
+      "ожидание начала движения",
+      "сосредоточенность",
+      "внимание"
+    ],
+    "actions": [
+      "руки на поясе",
+      "покачивание головой в такт музыке",
+      "ожидание начала движения"
+    ],
     "spoken_text": "",
-    "has_visual_content": false,
-    "has_audio": false,
+    "has_visual_content": true,
+    "has_audio": true,
     "has_speech": false,
-    "has_music": false,
-    "has_ambient_sound": false,
+    "has_music": true,
+    "has_ambient_sound": true,
     "has_noise": false,
     "preserve_original_audio": false,
-    "segment_count": 0,
+    "segment_count": 1,
     "locations": [],
-    "emotions": [],
+    "emotions": [
+      "сосредоточенность",
+      "внимание"
+    ],
     "dance_elements": [],
     "speech_topics": [],
-    "important_phrases": []
+    "important_phrases": [
+      "дети в танцевальном зале стоят с руками на поясе",
+      "девочка и мальчик слушают музыку в студии"
+    ]
   },
   "usage": {
     "can_use_visual": true,
-    "can_use_audio": false,
+    "can_use_audio": true,
     "can_use_speech": false,
     "can_use_music": false,
     "can_use_ambient_sound": false,

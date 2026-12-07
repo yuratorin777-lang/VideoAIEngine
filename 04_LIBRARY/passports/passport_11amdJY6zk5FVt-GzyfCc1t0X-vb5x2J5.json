@@ -1,0 +1,249 @@
+{
+  "passport_version": "3.0",
+  "created_at": "2026-12-07T12:38:05.063453+00:00",
+  "updated_at": "2026-12-07T12:38:05.063463+00:00",
+  "video": {
+    "file_id": "11amdJY6zk5FVt-GzyfCc1t0X-vb5x2J5",
+    "filename": "VID_20261013_181047.mp4",
+    "drive_url": "",
+    "mime_type": "video/mp4",
+    "size_bytes": 0,
+    "created_at": "",
+    "modified_at": ""
+  },
+  "classification": {
+    "project": "Pending_Classification",
+    "content_type": "raw_footage",
+    "status": "pending",
+    "primary_category": "educational",
+    "confidence": 0.9,
+    "categories": [],
+    "secondary_categories": [
+      "lifestyle"
+    ],
+    "possible_use_cases": [
+      "educational",
+      "b_roll_source"
+    ]
+  },
+  "transcription": {
+    "has_speech": true,
+    "language": "ru",
+    "full_text": "тянутые спинки. натянутые спинки. о. мишань, где спинк-то длинная?",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.0,
+        "speaker": "Speaker 1",
+        "text": "тянутые спинки. натянутые спинки. о."
+      },
+      {
+        "start": 8.0,
+        "end": 10.0,
+        "speaker": "Speaker 1",
+        "text": "мишань, где спинк-то длинная?"
+      }
+    ],
+    "segment_count": 2
+  },
+  "audio": {
+    "has_audio": true,
+    "has_speech": true,
+    "has_voice_over": false,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "has_silence": false,
+    "audio_type": "unknown",
+    "sound_classification": {
+      "primary_category": "speech",
+      "detected_categories": [
+        "speech",
+        "ambient"
+      ],
+      "confidence_notes": "Запись голоса инструктора на фоне помещения"
+    },
+    "original_audio_present": true,
+    "preserve_original_audio": true,
+    "audio_description": "Речь взрослого человека, дающего указания детям, фоновый шум помещения",
+    "music_description": "",
+    "voice_over_description": "",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 10.0,
+      "duration": 10.0,
+      "description": "Дети сидят на полу в помещении и выпрямляют спины",
+      "subjects": [
+        "дети"
+      ],
+      "actions": [
+        {
+          "action": "сидение на полу",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "выпрямление спины",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "action_elements": [
+        "сидение на полу",
+        "выпрямление спины"
+      ],
+      "dance_elements": [],
+      "camera": "общий план",
+      "composition": "дети расположены в пространстве комнаты на полу",
+      "emotion": [
+        "спокойствие"
+      ],
+      "location": [],
+      "interaction": "дети слушают инструктора",
+      "visual_tags": [
+        "дети",
+        "упражнение",
+        "помещение"
+      ],
+      "search_phrases": [
+        "дети сидят на полу в помещении",
+        "дети выполняют упражнение на осанку"
+      ],
+      "audio_in_scene": {
+        "speech": true,
+        "voice_over": false,
+        "music": false,
+        "ambient_sound": true,
+        "original_audio_present": true
+      },
+      "recommended_source_use": [
+        "visual",
+        "audio"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_001",
+      "start": 0.0,
+      "end": 10.0,
+      "duration": 10.0,
+      "semantic_description": "Дети сидят на полу в помещении и выпрямляют спины",
+      "subjects": [
+        "дети"
+      ],
+      "actions": [
+        {
+          "action": "сидение на полу",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "action": "выпрямление спины",
+          "start": 0.0,
+          "end": 0.0
+        }
+      ],
+      "dance_elements": [],
+      "emotions": [
+        "спокойствие"
+      ],
+      "camera": "общий план",
+      "visual_tags": [
+        "дети",
+        "упражнение",
+        "помещение"
+      ],
+      "search_tags": [
+        "дети",
+        "упражнение",
+        "помещение",
+        "сидение на полу",
+        "выпрямление спины",
+        "спокойствие"
+      ],
+      "search_phrases": [
+        "дети сидят на полу в помещении",
+        "дети выполняют упражнение на осанку"
+      ],
+      "speech": [
+        {
+          "start": 0.0,
+          "end": 8.0,
+          "speaker": "Speaker 1",
+          "text": "тянутые спинки. натянутые спинки. о."
+        },
+        {
+          "start": 8.0,
+          "end": 10.0,
+          "speaker": "Speaker 1",
+          "text": "мишань, где спинк-то длинная?"
+        }
+      ],
+      "spoken_text": "тянутые спинки. натянутые спинки. о. мишань, где спинк-то длинная?",
+      "has_speech": true,
+      "audio_usage": {
+        "has_audio": true,
+        "has_speech": true,
+        "has_music": false,
+        "has_ambient_sound": true,
+        "has_noise": false,
+        "can_use_original_audio": true,
+        "can_use_original_speech": true,
+        "can_use_original_music": false
+      }
+    }
+  ],
+  "search_index": {
+    "filename": "VID_20261013_181047.mp4",
+    "keywords": [
+      "дети",
+      "упражнение",
+      "помещение",
+      "сидение на полу",
+      "выпрямление спины",
+      "спокойствие"
+    ],
+    "actions": [
+      "сидение на полу",
+      "выпрямление спины"
+    ],
+    "spoken_text": "тянутые спинки. натянутые спинки. о. мишань, где спинк-то длинная?",
+    "has_visual_content": true,
+    "has_audio": true,
+    "has_speech": true,
+    "has_music": false,
+    "has_ambient_sound": true,
+    "has_noise": false,
+    "preserve_original_audio": true,
+    "segment_count": 1,
+    "locations": [],
+    "emotions": [
+      "спокойствие"
+    ],
+    "dance_elements": [],
+    "speech_topics": [],
+    "important_phrases": [
+      "дети сидят на полу в помещении",
+      "дети выполняют упражнение на осанку"
+    ]
+  },
+  "usage": {
+    "can_use_visual": true,
+    "can_use_audio": true,
+    "can_use_speech": true,
+    "can_use_music": false,
+    "can_use_ambient_sound": true,
+    "preserve_original_audio": true
+  },
+  "processing": {
+    "analysis_provider": "gemini",
+    "analysis_status": "completed",
+    "passport_status": "ready",
+    "transcription_status": "completed"
+  }
+}
